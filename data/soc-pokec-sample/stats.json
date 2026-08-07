@@ -1,0 +1,6 @@
+{
+    "dataset": "SNAP soc-Pokec",
+    "target_edges": 200000,
+    "seed": 42,
+    "status": "Dataset preparation placeholder"
+}

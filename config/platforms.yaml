@@ -1,0 +1,25 @@
+platforms:
+  cognodb:
+    name: CognoDB
+    query_language: Cypher
+    tier: Free
+
+  neo4j:
+    name: Neo4j AuraDB
+    query_language: Cypher
+    tier: Free
+
+  memgraph:
+    name: Memgraph Cloud
+    query_language: Cypher
+    tier: Free
+
+  arangodb:
+    name: ArangoDB Oasis
+    query_language: AQL
+    tier: Free
+
+  neptune:
+    name: Amazon Neptune
+    query_language: Gremlin
+    tier: Serverless
